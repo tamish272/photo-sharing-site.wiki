@@ -1,0 +1,5 @@
+*Name of application:* Photosite 
+
+*Description:* This application is a photo-sharing site. Users can upload/share their photos and can comment on it as well. Information regarding photos will be specified like photo creation date & time, comments posted, post date and time of comments, name of the user who posted photos and comments. A list of users is also visible on one of the webpage including index, first name and last name of the user. Tools and technologies: Ruby on rails, RubyMine IDE, SQLite database, GitHub. 
+
+"Youtube URL":https://youtu.be/v0j9nA7uPP0
