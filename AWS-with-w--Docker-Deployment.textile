@@ -1,0 +1,8 @@
+*SECTION-1: INTRO AND PURPOSE*
+
+Project: In this project, we have installed the simple Photosite in Ruby on Rails using SQLite database onto an Amazon EC2 instance.
+
+Youtube URL: 
+
+Docker: 
+ 
