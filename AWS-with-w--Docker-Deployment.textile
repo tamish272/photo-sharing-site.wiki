@@ -5,4 +5,14 @@ Project: In this project, we have installed the simple Photosite in Ruby on Rail
 Youtube URL: 
 
 Docker: 
- 
+
+*SECTION-2: DEMONSTRATION*
+
+*SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
+
+*SECTION-4: YOUTUBE URL*
+
+*SECTION-5: SPECIAL ISSUE 1*
+
+*SECTION-6: SPECIAL ISSUE 2*
+
