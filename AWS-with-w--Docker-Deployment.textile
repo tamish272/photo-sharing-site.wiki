@@ -4,7 +4,7 @@ Project: In this project, we have installed the simple Photosite in Ruby on Rail
 
 Youtube URL: 
 
-Docker: 
+Docker: We are using docker container for deploying our project. Firstly we need to download and install docker desktop from docker hub ("link":https://hub.docker.com/editions/community/docker-ce-desktop-mac). Then we need to created docker id on docker hub and log in from ("link":https://hub.docker.com/). Then we need to build a docker image and then push it in the created repository in the docker hub account. 
 
 *SECTION-2: DEMONSTRATION*
 
