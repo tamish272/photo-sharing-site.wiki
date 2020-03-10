@@ -12,6 +12,8 @@ Install docker hub and and create docker ID.
 Open terminal and perform the following commands:
 
 Login into your docker hub using *docker login*
+
+"image":https://github.com/tamish272/Photosite/tree/master/app/assets/images
 *SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
 
 *SECTION-4: YOUTUBE URL*
