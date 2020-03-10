@@ -49,7 +49,7 @@ Add Storage
 
 Add Tags 
 
-Now configure the security group. (Add rule-->change the port range to 0-3000 and let everything be as it is)
+Now configure the security group. (Add rule-->select type: Custom TCP Rule, change the port range to 0-3000, let source be: 0.0.0.0/0 )
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws4.png!
 
 Review instance launch and click on launch 
@@ -100,7 +100,14 @@ Now run the IP address of the instance in browser and your project will run:
 
 *SECTION-5: SPECIAL ISSUE 1*
 Q: What happens when an instance stops running?
-A: 
+A: When an instance stops running, the state of instance goes from running to stopping to stopped and the services goes down. The data will be recovered when instance starts running again. 
+Solution: Access the storage S3. Create a S3 bucket. Create the image of the instance and export it to the bucket in the form of an AMI.  
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/1.png!
 
 *SECTION-6: SPECIAL ISSUE 2*
+Q: What happens when you reboot an instance?
+A: Each time an instance is rebooted, a new IP address is generated. 
+Solution: Create and use elastic IP address to login for accessing EC2 instance instead of a public DNS. 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/2.png!  
 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/3.png!
