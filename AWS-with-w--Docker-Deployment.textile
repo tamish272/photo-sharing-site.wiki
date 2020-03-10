@@ -21,6 +21,9 @@ Build docker image using *sudo docker build -t tamishpatel272/photo_site .*
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/docker%20build.png!
 
 Verify that the image is created by using *sudo docker images*
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/docker%20images%20.png!
+
+Perform *docker tag image_id tamishpatel272/photo_site:latest* and *docker push tamishpatel272/photo_site* to push the image to the created repository in docker hub. 
 
 
 
