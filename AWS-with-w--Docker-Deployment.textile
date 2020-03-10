@@ -32,7 +32,15 @@ Refresh the docker hub page to check if image is pushed.
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/Docker%20hub.png!
 
 Now login to AWS management console account. 
- 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws1.png! 
+
+Go to Instances and click on Launch Instance to create one. 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws2.png!
+
+Choose an AMI (Ubuntu server) 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws3.png!
+
+
 
 
 
