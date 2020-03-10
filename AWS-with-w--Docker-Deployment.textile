@@ -97,7 +97,7 @@ Now run the IP address of the instance in browser and your project will run:
 *SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
 
 *SECTION-4: YOUTUBE URL*
-"Youtube URL ":https://youtu.be/LHe3u7TtkTk
+"Youtube URL":https://youtu.be/LHe3u7TtkTk
 
 *SECTION-5: SPECIAL ISSUE 1*
 Q: What happens when an instance stops running?
