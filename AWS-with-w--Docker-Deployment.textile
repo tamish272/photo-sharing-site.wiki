@@ -29,7 +29,10 @@ Perform *docker tag image_id tamishpatel272/photo_site:latest* and *docker push 
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/tag%20and%20push%20image.png!
 
 Refresh the docker hub page to check if image is pushed. 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/Docker%20hub.png!
 
+Now login to AWS management console account. 
+ 
 
 
 
