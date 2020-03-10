@@ -10,6 +10,8 @@ Docker: We are using docker container for deploying our project. Firstly we need
 
 Install docker hub and and create docker ID. 
 
+Create a repository in docker hub. 
+
 Open terminal and perform the following commands:
 
 Create two files: Dockerfile and docker-compose.yml 
@@ -25,6 +27,9 @@ Verify that the image is created by using *sudo docker images*
 
 Perform *docker tag image_id tamishpatel272/photo_site:latest* and *docker push tamishpatel272/photo_site* to push the image to the created repository in docker hub. 
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/tag%20and%20push%20image.png!
+
+Refresh the docker hub page to check if image is pushed. 
+
 
 
 
