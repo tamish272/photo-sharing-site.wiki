@@ -68,31 +68,31 @@ Open terminal and go to the directory where .pem file is stored.
 Perform these 2 commands given in your connect to instance pop-up. 
 *chmod 400 test.pem*
 *ssh -i "test.pem" ubuntu@ec2-52-14-55-166.us-east-2.compute.amazonaws.com*
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu1!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu1.png!
 
 Perform *sudo snap install docker*
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu2!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu2.png!
 
 Run the command: *sudo docker run -d -p 3000:3000 tamishpatel272/photo_site:latest*
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu3!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu3.png!
 
 Now to pull the image, perform *sudo docker pull tamishpatel272/photo_site*
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu4!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/ubuntu4.png!
 
 Now run the IP address of the instance in browser and your project will run:
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O1!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O1.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O2!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O2.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O3!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O3.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O4!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O4.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O5!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O5.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O6!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O6.png!
 
-!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O7!
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/O7.png!
 
 *SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
 
