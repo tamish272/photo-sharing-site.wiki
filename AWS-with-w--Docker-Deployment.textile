@@ -18,6 +18,7 @@ Login into your docker hub using *docker login*
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/Docker%20login.png!
 
 Build docker image using *sudo docker build -t tamishpatel272/photo_site*
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/docker%20build.png!
 
 
 
