@@ -40,7 +40,26 @@ Go to Instances and click on Launch Instance to create one.
 Choose an AMI (Ubuntu server) 
 !https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws3.png!
 
+Choose the instance type (free tier eligible) 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws8.png!
 
+Configure Instance 
+
+Add Storage 
+
+Add Tags 
+
+Now configure the security group. (Add rule-->change the port range to 0-3000 and let everything be as it is)
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws4.png!
+
+Review instance launch and click on launch 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws5.png!
+
+Instance is created and launched. (State-running) 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws6.png!
+
+Connect to your instance by clicking on connect button. A pop-up box appears with details: 
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/aws7.png! 
 
 
 
