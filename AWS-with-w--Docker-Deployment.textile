@@ -8,13 +8,18 @@ Docker: We are using docker container for deploying our project. Firstly we need
 
 *SECTION-2: DEMONSTRATION*
 
-"image":https://github.com/tamish272/Photosite/tree/master/app/assets/images
-
 Install docker hub and and create docker ID. 
 
 Open terminal and perform the following commands:
 
+Create two files: Dockerfile and docker-compose.yml 
+
 Login into your docker hub using *docker login*
+!https://github.com/tamish272/Photosite/blob/master/app/assets/images/Docker%20login.png!
+
+Build docker image using *sudo docker build -t tamishpatel272/photo_site*
+
+
 
 
 *SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
