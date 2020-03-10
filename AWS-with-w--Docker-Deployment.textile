@@ -2,7 +2,7 @@
 
 Project: In this project, we have installed the simple Photosite in Ruby on Rails using SQLite database onto an Amazon EC2 instance.
 
-Youtube URL: 
+Youtube URL: "Video":https://youtu.be/LHe3u7TtkTk
 
 Docker: We are using docker container for deploying our project. Firstly we need to download and install docker desktop from docker hub ("link":https://hub.docker.com/editions/community/docker-ce-desktop-mac). Then we need to created docker id on docker hub and log in from ("link":https://hub.docker.com/). Then we need to build a docker image and then push it in the created repository in the docker hub account. After launching our instance, we will pull the image from docker repository to run our project with IP address of EC2 instance. 
 
@@ -97,6 +97,7 @@ Now run the IP address of the instance in browser and your project will run:
 *SECTION-3: DISCUSSION OF ANYTHING NOT WORKING*
 
 *SECTION-4: YOUTUBE URL*
+"Youtube URL ":https://youtu.be/LHe3u7TtkTk
 
 *SECTION-5: SPECIAL ISSUE 1*
 Q: What happens when an instance stops running?
