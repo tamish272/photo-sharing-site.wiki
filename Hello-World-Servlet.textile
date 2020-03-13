@@ -1,0 +1,5 @@
+*Exercise:* ServletBegin
+
+*Purpose:* Create your own hello world servlet that you deploy to your GlassFish server on your local machine.
+
+
