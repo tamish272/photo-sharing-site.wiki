@@ -6,8 +6,15 @@
 
 1. Install Eclipse IDE.
 
-2. Install Glassfish server and set it up inside eclipse IDE.
+2. Install Glassfish server and set it up inside eclipse IDE
+!https://github.com/tamish272/Photosite/tree/master/app/assets/images/e1.png!
 
+3. Create a hello world servlet
+!https://github.com/tamish272/Photosite/tree/master/app/assets/images/e2.png!
 
-3. Create a hello world servlet 
+4. Create an index.html file 
+!https://github.com/tamish272/Photosite/tree/master/app/assets/images/e3.png!
+
+5. Deploy and run the index.html file on glassfish server 
+!https://github.com/tamish272/Photosite/tree/master/app/assets/images/e4.png!
 
