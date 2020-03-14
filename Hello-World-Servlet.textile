@@ -2,4 +2,12 @@
 
 *Purpose:* Create your own hello world servlet that you deploy to your GlassFish server on your local machine.
 
+*Working:* 
+
+1. Install Eclipse IDE.
+
+2. Install Glassfish server and set it up inside eclipse IDE.
+
+
+3. Create a hello world servlet 
 
